@@ -17,7 +17,7 @@ I created and maintain [Pydoll](https://github.com/autoscrape-labs/pydoll), an a
 ### Live
 
 <!-- LIVE:START -->
-**[Pydoll](https://github.com/autoscrape-labs/pydoll)** has **7,179** stars and **415** forks, latest release **[3.0.1](https://github.com/autoscrape-labs/pydoll/releases/tag/3.0.1)** on Nov 08, 2026.
+**[Pydoll](https://github.com/autoscrape-labs/pydoll)** has **7,180** stars and **416** forks, latest release **[3.0.1](https://github.com/autoscrape-labs/pydoll/releases/tag/3.0.1)** on Nov 08, 2026.
 
 **Recently merged**
 
@@ -27,7 +27,7 @@ I created and maintain [Pydoll](https://github.com/autoscrape-labs/pydoll), an a
 - [Connection Robustness](https://github.com/autoscrape-labs/pydoll/pull/477) in `autoscrape-labs/pydoll`, Nov 08, 2026
 - [build(deps): cap pydantic below 2.14](https://github.com/autoscrape-labs/pydoll/pull/476) in `autoscrape-labs/pydoll`, Nov 07, 2026
 
-<sub>Updated 2026-12-17 21:53 UTC by a GitHub Action that reads this data with Pydoll itself.</sub>
+<sub>Updated 2026-12-18 04:34 UTC by a GitHub Action that reads this data with Pydoll itself.</sub>
 <!-- LIVE:END -->
 
 <picture>
