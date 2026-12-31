@@ -27,7 +27,7 @@ I created and maintain [Pydoll](https://github.com/autoscrape-labs/pydoll), an a
 - [Connection Robustness](https://github.com/autoscrape-labs/pydoll/pull/477) in `autoscrape-labs/pydoll`, Nov 08, 2026
 - [build(deps): cap pydantic below 2.14](https://github.com/autoscrape-labs/pydoll/pull/476) in `autoscrape-labs/pydoll`, Nov 07, 2026
 
-<sub>Updated 2026-12-31 14:03 UTC by a GitHub Action (Pydoll was taking a day off, so plain urllib did the job).</sub>
+<sub>Updated 2026-12-31 23:16 UTC by a GitHub Action that reads this data with Pydoll itself.</sub>
 <!-- LIVE:END -->
 
 <picture>
